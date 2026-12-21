@@ -1,66 +1,50 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B2447&height=150&section=header" alt="GitHub Banner" width="100%">
-</div>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:19A7CE&height=200&section=header&text=Anderson%20Alves&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=AI%20Agents%20%C2%B7%20Automation%20%C2%B7%20Offensive%20Security&descSize=18&descAlignY=58" alt="Anderson Alves - AI Agents, Automation, Offensive Security" width="100%">
 
-<h1>
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand Emoji" width="30px"/> 
-  Hi, I'm <a href="https://github.com/andersonalvesdosreis">  Anderson</a>!
-  <img align="right" src="https://komarev.com/ghpvc/?username=andersonalvesdosreis&color=0B2447&style=flat-square" alt="GitHub profile views counter">
-</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=19A7CE&center=true&vCenter=true&width=620&lines=I+build+AI+agents+with+n8n;I+run+local+LLMs+on+my+own+homelab;I+break+things+in+my+lab+to+learn+how+to+defend+them" alt="I build AI agents with n8n. I run local LLMs on my own homelab. I break things in my lab to learn how to defend them."> </div>
 
-<div>
-  <img src="https://i.giphy.com/qgQUggAC3Pfv687qPC.gif" width="250px" align="right" alt="Neon laptop gif"/>
-</div>
+<h1> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving hand" width="30px"> Hi, I'm Anderson! <img align="right" src="https://komarev.com/ghpvc/?username=andersonalvesdosreis&color=0B2447&style=flat-square" alt="Profile views"> </h1>
 
-### <div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30px" align="center" alt="Rocket Emoji"/> Transforming ideas into code with creativity and consistency.</div> 
+<img src="https://i.giphy.com/qgQUggAC3Pfv687qPC.gif" width="250px" align="right" alt="Neon laptop">
 
-<ul>
-  <li>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Americas.png" alt="Globe Showing Americas" width="25px" align="center" /> Based in <strong>Brazil</strong>
-  </li>
-  <li>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Desktop Computer Emoji" width="25px" align="center" /> Role: <strong>Cybersecurity</strong>
-  </li>
-  <li>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/1st%20Place%20Medal.png" alt="Medal Emoji" width="25px" align="center" /> Creating projects, learning from mistakes, and <strong>evolving every day.</strong>
-  </li>
-  <li>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" alt="Brain Emoji" width="25px" align="center" /> Orchestrating <strong>intelligent workflows</strong> and smart projects.
-  </li>
-  <li>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" alt="Lightning Emoji" width="25px" align="center" /> Core Stack: <strong>Python, MySQL, and Linux</strong>.
-  </li>
-</ul>
+I automate the boring stuff and study how systems get broken into.
+<ul> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Americas.png" alt="Globe" width="25px" align="center"> Based in <strong>Brazil</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="25px" align="center"> Founder of <strong>AXON</strong>: websites, AI agents and automation</li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Robot" width="25px" align="center"> Building <strong>AI agents with n8n</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" alt="Lock" width="25px" align="center"> On the road to becoming a <strong>pentester</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/1st%20Place%20Medal.png" alt="Medal" width="25px" align="center"> <strong>PCEP</strong> certified (Python Institute)</li> </ul>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+<br clear="right">
 
-## <div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30px" align="center" alt="Laptop Emoji" /> Technical Skills:</div>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30px" align="center" alt="Rocket"> What I'm working on
+AI agents and automation
 
-![Python](https://img.shields.io/badge/Python-0B2447?style=flat&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0B2447?style=flat&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0B2447?style=flat&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0B2447?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-0B2447?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0B2447?style=flat&logo=visual-studio-code&logoColor=white)
+WhatsApp assistants that answer customers, look up and update prices, and hand over to a human
+n8n workflows connecting webhooks, REST APIs, memory and LLMs
+Models from the cloud (Gemini) and running locally (Ollama)
+Offensive security
 
-![gifgithub](https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif)
+A pentest agent in n8n that runs recon and scanning tools and reports what it finds
+Hands-on practice with Kali Linux, only on my own lab and authorized targets
+Homelab
 
-## <div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" alt="Globe with Meridians Emoji" width="30px" align="center" /> Get in touch:</div>
-  
+My own rack at home, with a Mac mini M4 hosting my agents, models and Python web apps
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30px" align="center" alt="Tools"> Tech stack
+AI and automation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Join%20My%20Network-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andersonalvesdosreis) 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="30px" alt="Hand Shake Emoji"/>
+n8n Ollama Gemini
 
-![gifgithub](https://private-user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzkwNDYzMTAsIm5iZiI6MTc3OTA0NjAxMCwicGF0aCI6Ii83NDAzODE5MC8yNDIzOTA1MjQtMGM3ZWI2ZWQtNjYzYi00Y2U0LWJmYmQtMTgyMzlhMzhiYTFiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA1MTclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNTE3VDE5MjY1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTlmNzRjODk5ZDY3MjZhZmZlODlmMDJjYjcwYTc3ZDNhYjdhZWMzN2QyZGZkMTRmYTA4Nzg3ZDdkNGMxMDJiMjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.lcP-G1LxxTUNgZMxmMdFa4zNr9jgNPfM-3QfsaDgSJI)
+Security and networking
 
-<br>
+Kali Linux Nmap Gobuster SearchSploit Cisco
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B2447&height=150&section=footer" alt="GitHub Banner Bottom" width="100%">
-</div>
+Development and infrastructure
+
+Python MySQL Linux Docker Tailscale Git
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bullseye.png" width="30px" align="center" alt="Bullseye"> Roadmap
+[x] PCEP (Python)
+[ ] Cisco CCNA 200-301 (exam planned for January 2027)
+[ ] CompTIA Security+
+[ ] Red team and blue team AI agents
+<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg"> <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg"> </picture> </div>
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="30px" align="center" alt="Handshake"> Get in touch
+LinkedIn X
+
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:19A7CE&height=120&section=footer" alt="" width="100%"> </div>
