@@ -1,50 +1,134 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:19A7CE&height=200&section=header&text=Anderson%20Alves&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=AI%20Agents%20%C2%B7%20Automation%20%C2%B7%20Offensive%20Security&descSize=18&descAlignY=58" alt="Anderson Alves - AI Agents, Automation, Offensive Security" width="100%">
+<!--
+  Oh, a source code reader. I like you already.
+  RkxBR3t0ZWxuZXRfaXNfYV9zY3JlZW5fZG9vcn0=
+-->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=19A7CE&center=true&vCenter=true&width=620&lines=I+build+AI+agents+with+n8n;I+run+local+LLMs+on+my+own+homelab;I+break+things+in+my+lab+to+learn+how+to+defend+them" alt="I build AI agents with n8n. I run local LLMs on my own homelab. I break things in my lab to learn how to defend them."> </div>
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Anderson. AI agents, pentest and a homelab in my bedroom.">
 
-<h1> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving hand" width="30px"> Hi, I'm Anderson! <img align="right" src="https://komarev.com/ghpvc/?username=andersonalvesdosreis&color=0B2447&style=flat-square" alt="Profile views"> </h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/andersonalvesdosreis"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://x.com/andersonalvesdr"><img src="assets/btn-x.svg" width="150" alt="X"></a>
+</p>
 
-<img src="https://i.giphy.com/qgQUggAC3Pfv687qPC.gif" width="250px" align="right" alt="Neon laptop">
+I'm from Minas Gerais, Brazil. I run **AXON**, where I build websites, AI agents and automations. The rest of the time I'm learning how to break into things, legally.
 
-I automate the boring stuff and study how systems get broken into.
-<ul> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Americas.png" alt="Globe" width="25px" align="center"> Based in <strong>Brazil</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="25px" align="center"> Founder of <strong>AXON</strong>: websites, AI agents and automation</li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Robot" width="25px" align="center"> Building <strong>AI agents with n8n</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" alt="Lock" width="25px" align="center"> On the road to becoming a <strong>pentester</strong></li> <li><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/1st%20Place%20Medal.png" alt="Medal" width="25px" align="center"> <strong>PCEP</strong> certified (Python Institute)</li> </ul>
+## My robots work while I sleep
 
-<br clear="right">
+<img src="assets/agent.svg" width="100%" alt="A customer texts at 3 AM and my n8n agent answers.">
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30px" align="center" alt="Rocket"> What I'm working on
-AI agents and automation
+<details>
+<summary><b>Open the robot and look inside</b></summary>
+<br>
 
-WhatsApp assistants that answer customers, look up and update prices, and hand over to a human
-n8n workflows connecting webhooks, REST APIs, memory and LLMs
-Models from the cloud (Gemini) and running locally (Ollama)
-Offensive security
+| Part | What it does |
+| --- | --- |
+| **Webhook** | Wakes up when a WhatsApp message arrives |
+| **If** | Ignores groups, empty messages and the robot's own replies |
+| **Agent** | Reads the message and decides what to do |
+| **Brain** | Gemini in the cloud, or Ollama on my Mac mini |
+| **Memory** | Remembers the last messages, so nobody has to repeat themselves |
+| **Send** | Replies to the customer. A human can take over |
 
-A pentest agent in n8n that runs recon and scanning tools and reports what it finds
-Hands-on practice with Kali Linux, only on my own lab and authorized targets
-Homelab
+</details>
 
-My own rack at home, with a Mac mini M4 hosting my agents, models and Python web apps
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30px" align="center" alt="Tools"> Tech stack
-AI and automation
+## Can you break into my lab?
 
-n8n Ollama Gemini
+<img src="assets/doors.svg" width="100%" alt="Three open ports: 22 SSH, 23 Telnet and 80 HTTP. Pick a door.">
 
-Security and networking
+The scan found three open ports. Click the one you would try first.
 
-Kali Linux Nmap Gobuster SearchSploit Cisco
+<details>
+<summary><b>Door 22: SSH</b></summary>
+<br>
 
-Development and infrastructure
+> The door asks for a key. You don't have one. You listen to the traffic, but it's all encrypted.
 
-Python MySQL Linux Docker Tailscale Git
+**Locked out.** That's SSH doing its job. Try another door.
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Bullseye.png" width="30px" align="center" alt="Bullseye"> Roadmap
-[x] PCEP (Python)
-[ ] Cisco CCNA 200-301 (exam planned for January 2027)
-[ ] CompTIA Security+
-[ ] Red team and blue team AI agents
-<div align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg"> <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg"> </picture> </div>
+</details>
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="30px" align="center" alt="Handshake"> Get in touch
-LinkedIn X
+<details>
+<summary><b>Door 23: Telnet</b></summary>
+<br>
 
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2447,100:19A7CE&height=120&section=footer" alt="" width="100%"> </div>
+> No encryption. You capture the traffic and the admin's password goes by in plain text.
+
+**You're in.** Now what?
+
+<details>
+<summary>Change the wallpaper to a cat</summary>
+<br>
+
+Funny, but it's outside the agreed scope. **Game over.** The cat stays, though.
+
+</details>
+
+<details>
+<summary>Write the report and tell them to switch to SSH</summary>
+<br>
+
+**You win.** That's the difference between a pentester and a criminal.
+
+There's one flag left. It's hidden in the source code of this page, and it's not written in plain text. [Open the source](https://github.com/andersonalvesdosreis/andersonalvesdosreis/blob/main/README.md?plain=1) and decode it.
+
+**Got it?** [Sign the hall of fame](https://github.com/andersonalvesdosreis/andersonalvesdosreis/issues/new?title=I%20found%20the%20flag&body=How%20I%20decoded%20it%3A%20) and tell me how you did it. Don't post the flag!
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Door 80: HTTP</b></summary>
+<br>
+
+> You run Gobuster and find a forgotten login page. It goes in the report, but it doesn't let you in.
+
+**Good find, wrong door.** One of the others is much worse.
+
+</details>
+
+## What I carry
+
+<img src="assets/inventory.svg" width="100%" alt="n8n, Ollama, Gemini, Python, Kali, Cisco, Linux, Docker, MySQL, Tailscale, Git and GitHub.">
+
+## Where I'm going
+
+<img src="assets/quest.svg" width="100%" alt="PCEP and AI agents done. CCNA in January 2027, then Security+, red and blue team AI agents, and pentester.">
+
+## Networking, explained my way
+
+I only remember things when I turn them into a story. Guess first, then click.
+
+<details>
+<summary>What is <b>port security</b>?</summary>
+<br>
+The doorman. If your MAC address isn't on the list, you're not coming in.
+</details>
+
+<details>
+<summary>What is <b>OSPF</b>?</summary>
+<br>
+Kids trading cards. Everyone shows what they have, until they all know every card on the playground.
+</details>
+
+<details>
+<summary>What is a <b>floating static route</b>?</summary>
+<br>
+The stunt double. It only shows up when the main actor can't do the scene.
+</details>
+
+<details>
+<summary>What are the <b>control plane</b> and the <b>data plane</b>?</summary>
+<br>
+The engineer and the bricklayer. One decides, the other carries the bricks.
+</details>
+
+## Feeding time
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/andersonalvesdosreis/andersonalvesdosreis/output/github-contribution-grid-snake.svg">
+</picture>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=andersonalvesdosreis&color=0B2447&style=flat-square&label=visitors" alt="Visitor count"></p>
