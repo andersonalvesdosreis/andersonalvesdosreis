@@ -3,19 +3,19 @@
   RkxBR3t0ZWxuZXRfaXNfYV9zY3JlZW5fZG9vcn0=
 -->
 
-<img src="assets/hero.svg" width="100%" alt="Hi, I'm Anderson. AI agents, pentest and a homelab in my bedroom.">
+<img src="hero.svg" width="100%" alt="Hi, I'm Anderson. AI agents, pentest and a homelab in my bedroom.">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/andersonalvesdosreis"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/andersonalvesdosreis"><img src="btn-linkedin.svg" width="150" alt="LinkedIn"></a>
   &nbsp;
-  <a href="https://x.com/andersonalvesdr"><img src="assets/btn-x.svg" width="150" alt="X"></a>
+  <a href="https://x.com/andersonalvesdr"><img src="btn-x.svg" width="150" alt="X"></a>
 </p>
 
 I'm from Minas Gerais, Brazil. I run **AXON**, where I build websites, AI agents and automations. The rest of the time I'm learning how to break into things, legally.
 
 ## My robots work while I sleep
 
-<img src="assets/agent.svg" width="100%" alt="A customer texts at 3 AM and my n8n agent answers.">
+<img src="agent.svg" width="100%" alt="A customer texts at 3 AM and my n8n agent answers.">
 
 <details>
 <summary><b>Open the robot and look inside</b></summary>
@@ -34,7 +34,7 @@ I'm from Minas Gerais, Brazil. I run **AXON**, where I build websites, AI agents
 
 ## Can you break into my lab?
 
-<img src="assets/doors.svg" width="100%" alt="Three open ports: 22 SSH, 23 Telnet and 80 HTTP. Pick a door.">
+<img src="doors.svg" width="100%" alt="Three open ports: 22 SSH, 23 Telnet and 80 HTTP. Pick a door.">
 
 The scan found three open ports. Click the one you would try first.
 
@@ -90,11 +90,11 @@ There's one flag left. It's hidden in the source code of this page, and it's not
 
 ## What I carry
 
-<img src="assets/inventory.svg" width="100%" alt="n8n, Ollama, Gemini, Python, Kali, Cisco, Linux, Docker, MySQL, Tailscale, Git and GitHub.">
+<img src="inventory.svg" width="100%" alt="n8n, Ollama, Gemini, Python, Kali, Cisco, Linux, Docker, MySQL, Tailscale, Git and GitHub.">
 
 ## Where I'm going
 
-<img src="assets/quest.svg" width="100%" alt="PCEP and AI agents done. CCNA in January 2027, then Security+, red and blue team AI agents, and pentester.">
+<img src="quest.svg" width="100%" alt="PCEP and AI agents done. CCNA in January 2027, then Security+, red and blue team AI agents, and pentester.">
 
 ## Networking, explained my way
 
